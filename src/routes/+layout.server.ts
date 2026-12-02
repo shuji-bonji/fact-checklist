@@ -219,8 +219,7 @@ const metaDataByLanguage: Record<Language, MetaData> = {
     ogUrl: 'https://fact-checklist.vercel.app/hi',
     twitterCard: 'summary_large_image',
     twitterTitle: 'Fact Checklist - तथ्य जांच',
-    twitterDescription:
-      'गलत सूचना से बचें! 20 वैज्ञानिक मानदंडों के साथ विश्वसनीयता का मूल्यांकन करें',
+    twitterDescription: 'गलत सूचना से बचें! 20 वैज्ञानिक मानदंडों के साथ विश्वसनीयता का मूल्यांकन करें',
     twitterImage: 'https://fact-checklist.vercel.app/og-image.png',
     canonicalUrl: 'https://fact-checklist.vercel.app/hi',
     alternateLinks: [],

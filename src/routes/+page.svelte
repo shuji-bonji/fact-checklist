@@ -1,29 +1,29 @@
 <script lang="ts">
-  import { onMount, tick } from 'svelte';
-  import { goto, replaceState } from '$app/navigation';
-  import { page } from '$app/stores';
   import { browser } from '$app/environment';
+  import { goto, replaceState } from '$app/navigation';
   import { base } from '$app/paths';
+  import { page } from '$app/stores';
+  import { getCategories } from '$lib/data/checklist-items.js';
+  import { t } from '$lib/i18n/simple-store.svelte.js';
   import {
     refactoredChecklistStore,
     saveToSessionStorage
   } from '$lib/stores/refactoredChecklistStore.svelte.js';
-  import { getCategories } from '$lib/data/checklist-items.js';
   import type { JudgmentType } from '$lib/types/checklist.js';
-  import { t } from '$lib/i18n/simple-store.svelte.js';
+  import { onMount, tick } from 'svelte';
   import type { PageData } from './$types';
 
   // Svelte5の新しいprops構文
   // dataは現在使用していないが、PageDataの型情報を保持
-  const { data: _data } = $props<{ data: PageData }>();
+  const { data: _data }: { data: PageData } = $props();
 
   // シンプルなi18nストアは常に初期化済み
   const isInitialized = true;
 
   import CheckSection from '$lib/components/CheckSection.svelte';
-  import ScoreDisplay from '$lib/components/ScoreDisplay.svelte';
-  import HistorySidebar from '$lib/components/HistorySidebar.svelte';
   import ExportModal from '$lib/components/ExportModal.svelte';
+  import HistorySidebar from '$lib/components/HistorySidebar.svelte';
+  import ScoreDisplay from '$lib/components/ScoreDisplay.svelte';
 
   // State
   let title = $state('');
