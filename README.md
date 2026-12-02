@@ -60,7 +60,7 @@ languages** with full internationalization support.
 | 繁體中文 (Traditional Chinese) | zh-TW | CJK        | ✅ Complete       |
 | Español (Spanish)              | es    | Latin      | ✅ Complete       |
 | Português (Portuguese)         | pt    | Latin      | ✅ Complete       |
-| हिन्दी (Hindi)                 | hi    | Devanagari | ✅ Complete       |
+| हिन्दी (Hindi)                  | hi    | Devanagari | ✅ Complete       |
 | Deutsch (German)               | de    | Latin      | ✅ Complete       |
 | Italiano (Italian)             | it    | Latin      | ✅ Complete       |
 | العربية (Arabic)               | ar    | Arabic     | ✅ Complete (RTL) |

@@ -1,6 +1,6 @@
 import { sveltekit } from '@sveltejs/kit/vite';
-import { VitePWA } from 'vite-plugin-pwa';
 import { defineConfig } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(({ mode }) => {
   // GitHub Pages環境判定（process エラーを回避）
@@ -157,8 +157,8 @@ export default defineConfig(({ mode }) => {
       target: 'es2022',
       rollupOptions: {
         output: {
-          manualChunks: {
-            vendor: ['svelte']
+          manualChunks(id: string): string | undefined {
+            return id.includes('/node_modules/svelte/') ? 'vendor' : undefined;
           }
         }
       }
